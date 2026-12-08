@@ -1,0 +1,117 @@
+/* Copia de air-theme2/functions/theme/css/editor-style.css (18/10/2026) sin sus @import a Google Fonts.
+   Las tipografias salen de wp-content/fonts/fuentes-locales.css (ver functions.php). */
+/*Default Fonts*/ 
+body,.mce-content-body { 
+	font-family: 'Poppins', sans-serif;
+	font-weight: 300; 
+	letter-spacing: 0.5px; 
+	line-height: 1.5;
+	-webkit-font-smoothing: antialiased;
+ 	-webkit-text-size-adjust: 100%;
+ 	-moz-osx-font-smoothing: grayscale;
+ 	text-rendering: optimizeLegibility;
+}
+
+.mce-content-body { 
+	font-size: 18px; 
+	font-style: normal;
+}
+.mce-content-body p {
+	margin: 0;
+	margin-bottom:var(--text-para-spacing, 0);
+}
+.mce-content-body h1,
+.mce-content-body h2,
+.mce-content-body h3,
+.mce-content-body h4,
+.mce-content-body h5,
+.mce-content-body h6 {
+	font-family: 'Libre Baskerville', serif; 
+	font-weight: 700; 
+	letter-spacing: 0.5px;
+	line-height: 1;
+	margin: 0;
+}
+.mce-content-body h1 {
+	font-size: 42px;
+}
+
+.mce-content-body h2 {
+	font-size: 32px;
+}
+
+.mce-content-body h3 {
+	font-size: 28px;
+}
+
+.mce-content-body h4 {
+	font-size: 24px;
+}
+
+.mce-content-body h5 {
+	font-size: 22px;
+}
+
+.mce-content-body h6 {
+	font-size: 20px;
+}
+blockquote {
+	position: relative;
+	font-style: italic;
+	line-height: 1.5;
+	border-left: 2px solid currentColor;
+	padding-left: 20px;
+	margin-left: 0;
+}
+
+a {
+	color: inherit;
+	text-decoration: none;
+}
+/* bullet list */
+.mce-content-body ul,
+.mce-content-body ol {
+	margin-bottom: 20px;
+}
+
+.mce-content-body ul ul,
+.mce-content-body ol ol {
+	margin-bottom: 0;
+}
+
+.mce-content-body ul li {
+	list-style: disc;
+	margin-left: 30px;
+	margin-top: 10px;
+}
+
+.mce-content-body ol li {
+	list-style: decimal;
+	margin-left: 30px;
+	margin-top: 10px;
+} 
+/* table */
+.mce-content-body table,.mce-content-body th,.mce-content-body td {
+	border: 1px solid #ccc;
+	padding: 6px;
+}
+
+.mce-content-body th,.mce-content-body td {
+	border-width: 0 1px 1px 0;
+}
+
+.mce-content-body table {
+	border-width: 1px 0 0 1px;
+	font-size: .8em;
+	padding: 0;
+	border-spacing: 0;
+}
+
+.mce-content-body dd {
+	margin-bottom: 30px;
+	margin-left: 0;
+}
+
+.mce-content-body dl dt {
+	font-weight: bold;
+}

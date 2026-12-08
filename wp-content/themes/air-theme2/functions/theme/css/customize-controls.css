@@ -1,0 +1,12 @@
+/* Customzie */
+#customize-control-display_header_text, 
+#accordion-section-header_image,
+#customize-control-header_textcolor,
+#customize-control-background_color,
+#accordion-section-colors {
+	display: none!important;
+}
+
+#customize-controls h2.customize-control-title {
+	font-size: 1.3em;
+}
